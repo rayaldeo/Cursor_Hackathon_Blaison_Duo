@@ -1,3 +1,6 @@
+# Authors:
+Jonathan Elliott
+Sean Park
 # Drift
 
 Material Design 3 file explorer for the Cursor hackathon. Boring format, rebuilt around two real workflows: **natural-language search** and **quick actions**.
